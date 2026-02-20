@@ -1,0 +1,10 @@
+streamlit
+chromadb
+pdfplumber
+python-docx
+pandas
+tqdm
+requests
+sentence-transformers
+rank-bm25
+plotly

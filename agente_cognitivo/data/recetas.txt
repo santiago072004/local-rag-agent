@@ -1,0 +1,312 @@
+
+=== PIZZAS ===
+
+=== PIZZA CLÁSICA DE JAMÓN Y QUESO ===
+Ingredientes:
+- Base de pizza (Portapizza semigrueso ID 233)
+- Pasta de tomate TOMATICO BG 4200 GR (ID 156)
+- Queso doble crema MONTAÑA tajado 2500 G (ID 125)
+- Jamón ahumado EMBUCARNES 3000 GRA (ID 66)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+
+Preparación:
+1. Precalentar horno a 220°C.
+2. Extender pasta de tomate sobre base de pizza.
+3. Cubrir con queso tajado y jamón picado.
+4. Rociar con gotas de aceite.
+5. Hornear 12-15 minutos hasta que el queso burbujee.
+
+=== PIZZA DE SALCHICHA Y TOCINETA ===
+Ingredientes:
+- Base de pizza (Portapizza grueso ID 234)
+- Pasta de tomate TOMATICO BG 4200 GR (ID 156)
+- Queso doble crema APROCOLEA tajado 2500 G (ID 128)
+- Salchicha PINER 1250 GRA X 15 UNI (ID 17)
+- Tocineta recorte COLEO 1000 GR (ID 38)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+
+Preparación:
+1. Precalentar horno a 220°C.
+2. Extender pasta de tomate sobre base de pizza.
+3. Cubrir con queso tajado, salchicha picada y tocineta frita.
+4. Rociar con gotas de aceite.
+5. Hornear 12-15 minutos hasta que el queso burbujee.
+
+=== PIZZA DE CARNE AHUMADA Y CHAMPIÑONES ===
+Ingredientes:
+- Base de pizza (Portapizza económico ID 235)
+- Pasta de tomate TOMATICO BG 4200 GR (ID 156)
+- Queso doble crema SABOR CAMPO tajado 2500 G (ID 131)
+- Carne ahumada COLEO 110 GRA 30 UNI (ID 83)
+- Champiñón BLANCO 1000 GR (ID 133)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+
+Preparación:
+1. Precalentar horno a 220°C.
+2. Extender pasta de tomate sobre base de pizza.
+3. Cubrir con queso tajado, carne ahumada picada y champiñones.
+4. Rociar con gotas de aceite.
+5. Hornear 12-15 minutos hasta que el queso burbujee.
+
+=== PIZZA DE MORTADELA Y QUESO ===
+Ingredientes:
+- Base de pizza (Portapizza semigrueso ID 233)
+- Pasta de tomate TOMATICO BG 4200 GR (ID 156)
+- Queso doble crema SABOR CAMPO tajado 2500 G (ID 131)
+- Mortadela BOYACENSE 500 GR (ID 64)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+
+Preparación:
+1. Precalentar horno a 220°C.
+2. Extender pasta de tomate sobre base de pizza.
+3. Cubrir con queso tajado y mortadela picada.
+4. Rociar con gotas de aceite.
+5. Hornear 12-15 minutos hasta que el queso burbujee.
+
+=== PIZZA DE CHORIZO Y QUESO ===
+Ingredientes:
+- Base de pizza (Portapizza grueso ID 234)
+- Pasta de tomate TOMATICO BG 4200 GR (ID 156)
+- Queso doble crema APROCOLEA tajado 2500 G (ID 128)
+- Chorizo PINER PARRILERO 900 GRA 10 UNI (ID 45)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+
+Preparación:
+1. Precalentar horno a 220°C.
+2. Extender pasta de tomate sobre base de pizza.
+3. Cubrir con queso tajado y chorizo picado.
+4. Rociar con gotas de aceite.
+5. Hornear 12-15 minutos hasta que el queso burbujee.
+
+=== HAMBURGUESAS ===
+
+=== HAMBURGUESA CLÁSICA CON QUESO ===
+Ingredientes:
+- Pan hamburguesa REPAN X 12 UNI (ID 72)
+- Carne apanada KLICK 2400 GRA 24 UNI (ID 67)
+- Queso doble crema MONTAÑA tajado 2500 G (ID 125)
+- Salsa mayonesa TOMATICO BG 4000 GR (ID 81)
+- Salsa BBQ TOMATICO BG 4000 GR (ID 85)
+
+Preparación:
+1. Freír carne apanada según instrucciones.
+2. Tostar pan hamburguesa.
+3. Untar mayonesa en ambas mitades del pan.
+4. Montar: base de pan, carne apanada, queso tajado, salsa BBQ, tapa de pan.
+5. Servir caliente en porta hamburguesa semigrueso (ID 435).
+
+=== HAMBURGUESA CON TOCINETA Y QUESO ===
+Ingredientes:
+- Pan hamburguesa ARTESANAL X 12 UNI (ID 73)
+- Carne apanada KLICK 2400 GRA 24 UNI (ID 67)
+- Queso doble crema APROCOLEA tajado 2500 G (ID 128)
+- Tocineta premium COLEO 1000 GR (ID 35)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+
+Preparación:
+1. Freír carne apanada y tocineta hasta dorar.
+2. Tostar pan hamburguesa.
+3. Untar salsa rosada en ambas mitades del pan.
+4. Montar: base de pan, carne apanada, tocineta, queso tajado, tapa de pan.
+5. Servir caliente en porta hamburguesa grueso (ID 434).
+
+=== HAMBURGUESA CON JAMÓN AHUMADO ===
+Ingredientes:
+- Pan hamburguesa REPAN X 12 UNI (ID 72)
+- Carne apanada KLICK 2400 GRA 24 UNI (ID 67)
+- Queso doble crema SABOR CAMPO tajado 2500 G (ID 131)
+- Jamón ahumado EMBUCARNES 1500 GRA (ID 68)
+- Salsa tártara TOMATICO BG 4000 GR (ID 111)
+
+Preparación:
+1. Freír carne apanada según instrucciones.
+2. Tostar pan hamburguesa.
+3. Untar salsa tártara en ambas mitades del pan.
+4. Montar: base de pan, carne apanada, jamón picado, queso tajado, tapa de pan.
+5. Servir caliente en porta hamburguesa económico (ID 437).
+
+=== HAMBURGUESA CON SALCHICHA ===
+Ingredientes:
+- Pan hamburguesa ARTESANAL X 12 UNI (ID 73)
+- Salchicha BERNA 1250 GRA X 15 UN (ID 19)
+- Queso doble crema APROCOLEA tajado 2500 G (ID 128)
+- Salsa BBQ TOMATICO BG 4000 GR (ID 85)
+- Salsa mayonesa TOMATICO BG 4000 GR (ID 81)
+
+Preparación:
+1. Cocinar salchicha y cortar en rodajas.
+2. Tostar pan hamburguesa.
+3. Untar mayonesa en ambas mitades del pan.
+4. Montar: base de pan, salchicha, queso tajado, salsa BBQ, tapa de pan.
+5. Servir caliente en porta hamburguesa semigrueso (ID 435).
+
+=== HAMBURGUESA CON CHORIZO ===
+Ingredientes:
+- Pan hamburguesa REPAN X 12 UNI (ID 72)
+- Chorizo PINER SANTARRO 900 GRA 10 UNI (ID 48)
+- Queso doble crema SABOR CAMPO tajado 2500 G (ID 131)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+- Salsa BBQ TOMATICO BG 4000 GR (ID 85)
+
+Preparación:
+1. Asar chorizo hasta dorar.
+2. Tostar pan hamburguesa.
+3. Untar salsa rosada en ambas mitades del pan.
+4. Montar: base de pan, chorizo, queso tajado, salsa BBQ, tapa de pan.
+5. Servir caliente en porta hamburguesa grueso (ID 434).
+
+
+=== SALCHIPAPAS ===
+
+=== SALCHIPAPAS PREMIUM CON QUESO ===
+Ingredientes:
+- Papa importada ECOFROS 2500 GR (ID 200)
+- Salchicha ZENU 1440 GRA X 18 UN (ID 20)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+- Queso doble crema MONTAÑA libra (ID 126)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+
+Preparación:
+1. Freír papas en aceite a 180°C hasta dorar (8-10 min).
+2. Cocinar salchichas y cortar en rodajas.
+3. Mezclar papas y salchichas en envase P1 DARNEL.
+4. Agregar queso rallado.
+5. Servir con salsa rosada al lado.
+
+=== SALCHIPAPAS CON TOCINETA ===
+Ingredientes:
+- Papa importada ECOFROS 1000 GR (ID 201)
+- Salchicha COLEO ALEMANA 1500 (ID 21)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+- Tocineta premium COLEO 1000 GR (ID 35)
+- Salsa BBQ TOMATICO BG 4000 GR (ID 85)
+
+Preparación:
+1. Freír papas en aceite a 180°C hasta dorar (8-10 min).
+2. Cocinar salchichas y freír tocineta hasta dorar.
+3. Mezclar papas, salchichas y tocineta en envase P1 DARNEL.
+4. Servir con salsa BBQ al lado.
+
+=== SALCHIPAPAS CON JAMÓN ===
+Ingredientes:
+- Papa importada ECOFROS 500 GR (ID 202)
+- Salchicha PINER 1250 GRA X 15 UNI (ID 17)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+- Jamón ahumado EMBUCARNES 500 GRA (ID 69)
+- Salsa mayonesa TOMATICO BG 4000 GR (ID 81)
+
+Preparación:
+1. Freír papas en aceite a 180°C hasta dorar (8-10 min).
+2. Cocinar salchichas y picar jamón.
+3. Mezclar papas, salchichas y jamón en envase P1 DARNEL.
+4. Servir con salsa mayonesa al lado.
+
+=== SALCHIPAPAS CON CHORIZO ===
+Ingredientes:
+- Papa importada ECOFROS 300 GR (ID 203)
+- Chorizo PINER PARRILERO 900 GRA 10 UNI (ID 45)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+- Queso doble crema APROCOLEA libra (ID 129)
+- Salsa tártara TOMATICO BG 4000 GR (ID 111)
+
+Preparación:
+1. Freír papas en aceite a 180°C hasta dorar (8-10 min).
+2. Asar chorizo y cortar en rodajas.
+3. Mezclar papas y chorizo en envase P1 DARNEL.
+4. Agregar queso rallado.
+5. Servir con salsa tártara al lado.
+
+=== SALCHIPAPAS CON CARNE AHUMADA ===
+Ingredientes:
+- Papa importada ECOFROS 150 GR (ID 204)
+- Salchicha BERNA 1250 GRA X 15 UN (ID 19)
+- Aceite DOÑA LEO 18 LITROS (ID 1)
+- Carne ahumada COLEO 110 GRA 30 UNI (ID 83)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+
+Preparación:
+1. Freír papas en aceite a 180°C hasta dorar (8-10 min).
+2. Cocinar salchichas y picar carne ahumada.
+3. Mezclar papas, salchichas y carne en envase P1 DARNEL.
+4. Servir con salsa rosada al lado.
+
+
+=== PERROS CALIENTES ===
+
+=== PERRO CALIENTE ESPECIAL CON TOCINETA ===
+Ingredientes:
+- Pan perro REPAN X 8 (ID 74)
+- Salchicha COLEO ALEMANA 1500 (ID 21)
+- Tocineta premium COLEO 1000 GR (ID 35)
+- Queso doble crema MONTAÑA libra (ID 126)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+
+Preparación:
+1. Cocinar salchicha en agua hirviendo 5 minutos o asar en plancha.
+2. Freír tocineta hasta dorar y picar.
+3. Calentar pan perro.
+4. Untar salsa rosada en el pan.
+5. Colocar salchicha, agregar tocineta y queso rallado.
+6. Servir inmediatamente en porta perro semigrueso (ID 426).
+
+=== PERRO CALIENTE CON JAMÓN ===
+Ingredientes:
+- Pan perro ARTESANAL X 12 (ID 75)
+- Salchicha ZENU 1440 GRA X 18 UN (ID 20)
+- Jamón ahumado EMBUCARNES 1500 GRA (ID 68)
+- Queso doble crema APROCOLEA libra (ID 129)
+- Salsa BBQ TOMATICO BG 4000 GR (ID 85)
+
+Preparación:
+1. Cocinar salchicha en agua hirviendo 5 minutos o asar en plancha.
+2. Picar jamón.
+3. Calentar pan perro.
+4. Untar salsa BBQ en el pan.
+5. Colocar salchicha, agregar jamón y queso rallado.
+6. Servir inmediatamente en porta perro grueso (ID 431).
+
+=== PERRO CALIENTE CON CHORIZO ===
+Ingredientes:
+- Pan perro REPAN X 8 (ID 74)
+- Chorizo PINER PARRILERO 900 GRA 10 UNI (ID 45)
+- Queso doble crema SABOR CAMPO libra (ID 132)
+- Salsa mayonesa TOMATICO BG 4000 GR (ID 81)
+
+Preparación:
+1. Asar chorizo hasta dorar.
+2. Calentar pan perro.
+3. Untar salsa mayonesa en el pan.
+4. Colocar chorizo y agregar queso rallado.
+5. Servir inmediatamente en porta perro económico (ID 428).
+
+=== PERRO CALIENTE CON CARNE AHUMADA ===
+Ingredientes:
+- Pan perro ARTESANAL X 12 (ID 75)
+- Salchicha PINER 1250 GRA X 15 UNI (ID 17)
+- Carne ahumada COLEO 110 GRA 30 UNI (ID 83)
+- Queso doble crema SABOR CAMPO libra (ID 132)
+- Salsa tártara TOMATICO BG 4000 GR (ID 111)
+
+Preparación:
+1. Cocinar salchicha en agua hirviendo 5 minutos o asar en plancha.
+2. Picar carne ahumada.
+3. Calentar pan perro.
+4. Untar salsa tártara en el pan.
+5. Colocar salchicha, agregar carne ahumada y queso rallado.
+6. Servir inmediatamente en porta perro semigrueso (ID 426).
+
+=== PERRO CALIENTE CON MORTADELA ===
+Ingredientes:
+- Pan perro REPAN X 8 (ID 74)
+- Salchicha BERNA 1250 GRA X 15 UN (ID 19)
+- Mortadela BOYACENSE 500 GR (ID 64)
+- Queso doble crema APROCOLEA libra (ID 129)
+- Salsa rosada TOMATICO BG 4000 GR (ID 90)
+
+Preparación:
+1. Cocinar salchicha en agua hirviendo 5 minutos o asar en plancha.
+2. Picar mortadela.
+3. Calentar pan perro.
+4. Untar salsa rosada en el pan.
+5. Colocar salchicha, agregar mortadela y queso rallado.
+6. Servir inmediatamente en porta perro económico (ID 428).
